@@ -15,12 +15,12 @@ export const translations = {
     "hero.badge.ultraMoist": "Ultra-Moist",
     "hero.badge.realIngredients": "Real Ingredients",
     "hero.badge.sold": "Made fresh with love",
-    "hero.title.line1": "ONE BITE. INSTANT HAPPINESS. 🍌",
+    "hero.title.line1": "YOUR LITTLE MOMENT OF HAPPINESS. 🍌",
     "hero.title.line2": "",
     "hero.subtitle":
-      "Life is sweeter with a little treat! Discover our deliciously moist, flavour-packed banana breads and creamy fruit parfaits freshly made with love and quality ingredients.",
+      "Indulge in freshly made banana breads and creamy fruit parfaits, crafted with love and the finest ingredients.",
     "hero.subtitle2":
-      "Whether you're treating yourself, surprising someone special or planning your next celebration, we've got something delicious for every occasion.",
+      "Perfect for every craving, every celebration, every moment.",
     "hero.shopAll": "SHOP ALL",
     "home.bestSellers": "Our Best Sellers",
     "home.bestSellersSubtitle":
@@ -362,12 +362,12 @@ export const translations = {
     "hero.badge.ultraMoist": "Супервлажный",
     "hero.badge.realIngredients": "Натуральные ингредиенты",
     "hero.badge.sold": "100+ проданных",
-    "hero.title.line1": "ОДИН КУСОЧЕК. МГНОВЕННОЕ СЧАСТЬЕ. 🍌",
+    "hero.title.line1": "ВАШ МАЛЕНЬКИЙ МОМЕНТ СЧАСТЬЯ. 🍌",
     "hero.title.line2": "",
     "hero.subtitle":
-      "Жизнь слаще с маленьким угощением! Откройте наши сочные и насыщенные вкусом банановые хлебы и кремовые фруктовые парфе, свежеприготовленные с любовью и из качественных ингредиентов.",
+      "Наслаждайтесь свежеприготовленными банановыми хлебами и кремовыми фруктовыми парфе, созданными с любовью и из лучших ингредиентов.",
     "hero.subtitle2":
-      "Балуете себя, удивляете кого-то особенного или планируете следующий праздник — у нас есть что-то вкусное на любой случай.",
+      "Идеальны для любой тяги, любого праздника, любого момента.",
     "hero.shopAll": "ВСЕ ТОВАРЫ",
     "home.bestSellers": "Наши бестселлеры",
     "home.bestSellersSubtitle":
