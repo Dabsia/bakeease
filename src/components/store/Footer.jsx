@@ -4,6 +4,7 @@ import { Mail, Phone } from "lucide-react";
 import PolicyModals from "./PolicyModals";
 import { FaFacebook, FaInstagram, FaTiktok } from "react-icons/fa6";
 import { useLanguage } from "../../context/LanguageContext";
+import tiaraLogo from "../../assets/tiara_logo.jpg";
 
 export default function Footer() {
   const [openPolicy, setOpenPolicy] = useState(null);
@@ -29,9 +30,13 @@ export default function Footer() {
       <div className="bg-foreground text-background py-12 px-4">
         <div className="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           <div>
-            <h3 className="font-heading text-xl font-bold mb-3">
-              {t("nav.brand")}
-            </h3>
+            <Link to="/" className="inline-block mb-3">
+              <img
+                src={tiaraLogo}
+                alt="Tiara's Bread Hub"
+                className="h-10 w-auto"
+              />
+            </Link>
             <p className="font-body text-sm text-background/60 mb-5">
               {t("footer.tagline")}
             </p>

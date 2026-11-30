@@ -5,6 +5,7 @@ import { useCart } from "../../context/CartContext";
 import { useLanguage } from "../../context/LanguageContext";
 import { Button } from "../ui/button";
 import LanguageSelector from "./LanguageSelector";
+import tiaraLogo from "../../assets/tiara_logo.jpg";
 
 export default function Navbar() {
   const { itemCount } = useCart();
@@ -29,8 +30,13 @@ export default function Navbar() {
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
         <Link
           to="/"
-          className="font-heading text-xl font-black text-foreground tracking-tight"
+          className="font-heading flex gap-x-1 text-xl font-black text-foreground tracking-tight"
         >
+          <img
+            alt="Tiara's Be Hub"
+            className="h-8 w-8"
+            src={tiaraLogo} 
+          />
           {t("nav.brand")}
         </Link>
 
