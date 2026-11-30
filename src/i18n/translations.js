@@ -6,7 +6,7 @@ export const LANGUAGES = [
 
 export const translations = {
   en: {
-    "nav.allBreads": "All Breads",
+    "nav.allBreads": "Shop",
     "nav.contact": "Contact",
     "nav.adminDashboard": "Admin Dashboard",
     "nav.brand": "Tiara's Bread Hub",
@@ -14,11 +14,13 @@ export const translations = {
     "toast.addedToCartWithName": "{{name}} added to cart!",
     "hero.badge.ultraMoist": "Ultra-Moist",
     "hero.badge.realIngredients": "Real Ingredients",
-    "hero.badge.sold": "100+ pieces Sold",
-    "hero.title.line1": "GO BANANAS",
-    "hero.title.line2": "FOR OUR BREADS!",
+    "hero.badge.sold": "Made fresh with love",
+    "hero.title.line1": "ONE BITE. INSTANT HAPPINESS. 🍌",
+    "hero.title.line2": "",
     "hero.subtitle":
-      "Freshly baked, right to your door. Artisan banana bread made with real ingredients and love.",
+      "Life is sweeter with a little treat! Discover our deliciously moist, flavour-packed banana breads and creamy fruit parfaits freshly made with love and quality ingredients.",
+    "hero.subtitle2":
+      "Whether you're treating yourself, surprising someone special or planning your next celebration, we've got something delicious for every occasion.",
     "hero.shopAll": "SHOP ALL",
     "home.bestSellers": "Our Best Sellers",
     "home.bestSellersSubtitle":
@@ -49,20 +51,25 @@ export const translations = {
     "reviews.3.text":
       "You can taste the quality ingredients. This isn't your average banana bread — it's next level.",
     "story.title": "Our Story",
+    "story.subtitle": "A LITTLE LOVE, A LOT OF FLAVOUR.",
     "story.intro":
-      "Tiara's Bread Hub began with a simple idea: create banana bread that actually tastes homemade, soft, moist, and full of real flavor.",
-    "story.m1.title": "Where It All Began",
-    "story.m1.text":
-      "Inspired by home, culture, and baking traditions rooted in craftsmanship.",
-    "story.m2.title": "A Taste of Home",
-    "story.m2.text":
-      "Focused on creating banana bread that feels warm, familiar, and personal.",
-    "story.m3.title": "Bringing the Craft to You",
-    "story.m3.text":
-      "Grown organically through word of mouth and repeat customers.",
-    "story.m4.title": "Built on Trust & Consistency",
-    "story.m4.text":
-      "Over 100+ loaves baked with the same passion and quality.",
+      "Every great treat begins with a little passion, and Tiara's Breadhub is no exception.",
+    "story.p1":
+      "Born out of a love for baking and the joy of sharing good food, Tiara's Breadhub was created to bring people together through delicious, freshly made treats.",
+    "story.p2":
+      "What started with a passion for creating the perfect banana bread has grown into a brand loved for its deliciously moist banana bread and refreshing fruit parfaits.",
+    "journey.title": "OUR JOURNEY",
+    "journey.1.title": "The Love Behind the Brand",
+    "journey.1.text": "Tiara's Breadhub was built on passion, creativity and the simple joy of making people happy through food.",
+    "journey.2.title": "More Than Just Banana Bread",
+    "journey.2.text": "We set out to make banana bread that is soft, moist and full of flavour, with delicious varieties to give every customer something to love.",
+    "journey.3.title": "Growing One Customer at a Time",
+    "journey.3.text": "Through word of mouth, returning customers and the love of our community, we've continued to grow beyond our kitchen.",
+    "journey.4.title": "Creating Memories Beyond Our Kitchen",
+    "journey.4.text": "From everyday treats to birthday celebrations, corporate events and special occasions, we're proud to be part of moments that matter.",
+    "journey.promise.title": "OUR PROMISE",
+    "journey.promise.text": "Every order is an opportunity to make someone's day a little sweeter. We believe in quality ingredients, great taste, attention to detail and making every customer feel special.",
+    "journey.tagline": "Tiara's Breadhub — Freshly made. Lovingly shared. Always delicious.",
     "footer.ctaTitle": "There's intention behind every loaf.",
     "footer.ctaBody":
       "We've tested, refined, and perfected our recipes and baking process to ensure every bread delivers the same fresh-baked taste, texture, and comfort every time.",
@@ -75,7 +82,7 @@ export const translations = {
     "footer.termsOfService": "Terms of Service",
     "footer.contact": "Contact",
     "footer.copyright": "© 2026 Tiara's Bread Hub. All rights reserved.",
-    "shop.allBreads": "All Breads",
+    "shop.allBreads": "Shop",
     "shop.errorLoading": "Error loading products:",
     "shop.noProducts": "No products found in this category.",
     "shop.category.all": "All",
@@ -178,6 +185,7 @@ export const translations = {
     "orders.emptySubtitle": "Once you place an order, it will appear here.",
     "orders.shopNow": "SHOP NOW",
     "language.label": "Language",
+    "shipping.nextShippingDate": "Next Shipping Date is",
   },
   et: {
     "nav.allBreads": "Kõik leivad",
@@ -223,20 +231,13 @@ export const translations = {
     "reviews.3.text":
       "Maitset on tunda kvaliteetsetest koostisosadest. See pole tavaline banaanileib — see on järgmine tase.",
     "story.title": "Meie lugu",
+    "story.subtitle": "VEIDI ARMASTUST, PALJU MAITSET.",
     "story.intro":
-      "Tiara's Bread Hub sai alguse lihtsast ideest: luua banaanileib, mis tõesti maitseb koduse, pehme, märja ja täis päris maitset.",
-    "story.m1.title": "Kust kõik algas",
-    "story.m1.text":
-      "Inspireeritud kodust, kultuurist ja käsitööpõhistest küpsetamistavadest.",
-    "story.m2.title": "Koduse maitse",
-    "story.m2.text":
-      "Keskendusime banaanileivale, mis tundub soe, tuttav ja isiklik.",
-    "story.m3.title": "Toome käsitöö teieni",
-    "story.m3.text":
-      "Kasvas orgaaniliselt suu kaudu ja korduvate klientide kaudu.",
-    "story.m4.title": "Usaldusele ja järjepidevusele",
-    "story.m4.text":
-      "Üle 100+ leiva küpsetatud sama kirge ja kvaliteediga.",
+      "Iga suurepärane maiustus algab veidi kirgega ja Tiara's Breadhub ei ole erand.",
+    "story.p1":
+      "Sündinud küpsetamisarmastusest ja hea toidu jagamise rõõmust, loodi Tiara's Breadhub, et tuua inimesi kokku maitsekate ja värskena valmistatud maiustuste kaudu.",
+    "story.p2":
+      "Mis algas kirge täiusliku banaanileiva loomise vastu, on kasvanud brändiks, mida armastatakse mahlakate banaanileibade ja värskendavate puuviljaparfaitide pärast.",
     "footer.ctaTitle": "Iga leiva taga on kavatsus.",
     "footer.ctaBody":
       "Oleme testinud, täiustanud ja täiustanud retsepte ja küpsetamisprotsessi, et iga leib pakub sama värsket maitset, tekstuuri ja mugavust.",
@@ -349,6 +350,7 @@ export const translations = {
     "orders.emptySubtitle": "Kui esitate tellimuse, kuvatakse see siin.",
     "orders.shopNow": "OSTLE KOHE",
     "language.label": "Keel",
+    "shipping.nextShippingDate": "Järgmine tarnekuupäev on",
   },
   ru: {
     "nav.allBreads": "Все хлебы",
@@ -360,10 +362,12 @@ export const translations = {
     "hero.badge.ultraMoist": "Супервлажный",
     "hero.badge.realIngredients": "Натуральные ингредиенты",
     "hero.badge.sold": "100+ проданных",
-    "hero.title.line1": "СХОДИТЕ С УМА",
-    "hero.title.line2": "ОТ НАШИХ ХЛЕБОВ!",
+    "hero.title.line1": "ОДИН КУСОЧЕК. МГНОВЕННОЕ СЧАСТЬЕ. 🍌",
+    "hero.title.line2": "",
     "hero.subtitle":
-      "Свежая выпечка прямо к вашей двери. Ремесленный банановый хлеб из натуральных ингредиентов и с любовью.",
+      "Жизнь слаще с маленьким угощением! Откройте наши сочные и насыщенные вкусом банановые хлебы и кремовые фруктовые парфе, свежеприготовленные с любовью и из качественных ингредиентов.",
+    "hero.subtitle2":
+      "Балуете себя, удивляете кого-то особенного или планируете следующий праздник — у нас есть что-то вкусное на любой случай.",
     "hero.shopAll": "ВСЕ ТОВАРЫ",
     "home.bestSellers": "Наши бестселлеры",
     "home.bestSellersSubtitle":
@@ -394,20 +398,25 @@ export const translations = {
     "reviews.3.text":
       "Чувствуется качество ингредиентов. Это не обычный банановый хлеб — это другой уровень.",
     "story.title": "Наша история",
+    "story.subtitle": "НЕМНОГО ЛЮБВИ, МНОГО ВКУСА.",
     "story.intro":
-      "Tiara's Bread Hub начался с простой идеи: создать банановый хлеб, который действительно вкусит как домашний — мягкий, влажный и с настоящим вкусом.",
-    "story.m1.title": "Где всё началось",
-    "story.m1.text":
-      "Вдохновлённые домом, культурой и традициями ремесленной выпечки.",
-    "story.m2.title": "Вкус дома",
-    "story.m2.text":
-      "Сосредоточились на хлебе, который ощущается тёплым, знакомым и личным.",
-    "story.m3.title": "Приносим ремесло к вам",
-    "story.m3.text":
-      "Выросли органично через сарафанное радио и постоянных клиентов.",
-    "story.m4.title": "На доверии и стабильности",
-    "story.m4.text":
-      "Более 100+ буханок испечено с той же страстью и качеством.",
+      "Каждое прекрасное угощение начинается с небольшой страсти, и Tiara's Breadhub не исключение.",
+    "story.p1":
+      "Рождённый из любви к выпечке и радости делиться хорошей едой, Tiara's Breadhub был создан, чтобы объединять людей через вкусные, свежеприготовленные угощения.",
+    "story.p2":
+      "То, что началось со страсти к созданию идеального бананового хлеба, выросло в бренд, который любят за его сочные банановые хлебы и освежающие фруктовые парфе.",
+    "journey.title": "НАШ ПУТЬ",
+    "journey.1.title": "Любовь за брендом",
+    "journey.1.text": "Tiara's Breadhub был создан на страсти, творчестве и простой радости делать людей счастливыми через еду.",
+    "journey.2.title": "Больше, чем просто банановый хлеб",
+    "journey.2.text": "Мы поставили цель сделать банановый хлеб мягким, влажным и насыщенным вкусом, с вкусными разновидностями, чтобы у каждого клиента было что-то полюбить.",
+    "journey.3.title": "Растём по одному клиенту за раз",
+    "journey.3.text": "Через сарафанное радио, возвращающихся клиентов и любовь нашего сообщества мы продолжаем расти за пределами нашей кухни.",
+    "journey.4.title": "Создаём воспоминания за пределами кухни",
+    "journey.4.text": "От повседневных угощений до празднования дней рождения, корпоративных мероприятий и особых случаев, мы гордимся тем, что являемся частью важных моментов.",
+    "journey.promise.title": "НАШЕ ОБЕЩАНИЕ",
+    "journey.promise.text": "Каждый заказ — это возможность сделать чей-то день немного слаще. Мы верим в качественные ингредиенты, отличный вкус, внимание к деталям и то, чтобы каждый клиент чувствовал себя особенным.",
+    "journey.tagline": "Tiara's Breadhub — Свежеприготовлено. С любовью разделено. Всегда вкусно.",
     "footer.ctaTitle": "За каждой буханкой стоит намерение.",
     "footer.ctaBody":
       "Мы тестировали, улучшали и оттачивали рецепты и процесс выпечки, чтобы каждый хлеб давал тот же свежий вкус, текстуру и уют.",
@@ -520,6 +529,7 @@ export const translations = {
     "orders.emptySubtitle": "После оформления заказа он появится здесь.",
     "orders.shopNow": "В МАГАЗИН",
     "language.label": "Язык",
+    "shipping.nextShippingDate": "Следующая дата доставки",
   },
 };
 

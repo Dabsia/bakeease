@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { Badge } from "../ui/badge";
 import { Sparkles, Leaf, Award } from "lucide-react";
-import bread from "../../assets/bread.jpg";
+import bread from "../../assets/bread1.jpg";
 import { useLanguage } from "../../context/LanguageContext";
 
 export default function HeroSection() {
@@ -41,9 +41,18 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.1 }}
-              className="font-body text-primary-foreground/80 mb-8 text-base md:text-lg max-w-md mx-auto md:mx-0"
+              className="font-body text-primary-foreground/80 mb-4 text-base md:text-lg max-w-md mx-auto md:mx-0"
             >
               {t("hero.subtitle")}
+            </motion.p>
+
+            <motion.p
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.2 }}
+              className="font-body text-primary-foreground/80 mb-8 text-base md:text-lg max-w-md mx-auto md:mx-0"
+            >
+              {t("hero.subtitle2")}
             </motion.p>
 
             <motion.div

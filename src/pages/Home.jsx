@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import HeroSection from "../components/store/HeroSection";
 import BakedFreshSection from "../components/store/BakedFreshSection";
 import OurStorySection from "../components/store/OurStorySection";
+import OurJourneySection from "../components/store/OurJourneySection";
 import ReviewsSection from "../components/store/ReviewsSection";
 import ProductCard from "../components/store/ProductCard";
 import { useLanguage } from "../context/LanguageContext";
@@ -55,6 +56,7 @@ export default function Home() {
 
       <BakedFreshSection />
       <ReviewsSection />
+      <OurJourneySection />
       <OurStorySection />
     </div>
   );
