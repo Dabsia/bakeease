@@ -4,31 +4,31 @@ import { useLanguage } from "../../context/LanguageContext";
 
 const policies = {
   refund: {
-    title: "Refund Policy",
+    title: "Cancellation, Refund & Order Policy",
     content: [
       {
-        heading: "Our Commitment",
-        body: "At Tiara's Bread Hub, your satisfaction is our top priority. We stand behind the quality of every loaf we bake. If you're not completely happy with your order, we want to make it right.",
+        heading: "Introduction",
+        body: "At Tiara's Bread Hub, we take pride in preparing fresh, delicious treats for every customer. Because our banana breads and parfaits are freshly prepared, we kindly ask customers to review our cancellation and refund policy before placing an order.",
       },
       {
-        heading: "1. Eligibility for Refunds",
-        body: "Refund requests must be made within 48 hours of receiving your order. To be eligible, your item must be unused, uneaten, and in the same condition you received it. We also require proof of purchase and a photo of the product.",
+        heading: "1. Order Cancellation",
+        body: "Cancellations made at least 72 hours before the scheduled delivery or collection time are eligible for a full refund. Cancellations made less than 72 hours before the scheduled delivery or collection time may be subject to deductions for reasonable costs already incurred. Once preparation or baking has started, a full refund may no longer be possible. All cancellation requests must be communicated directly to us through our official contact channels.",
       },
       {
-        heading: "2. Non-Refundable Items",
-        body: "Due to the perishable nature of our baked goods, we cannot accept returns on partially consumed products. Gift cards and downloadable items are also non-refundable.",
+        heading: "2. Refunds",
+        body: "Due to the fresh and perishable nature of our products, we do not accept returns of food products simply because a customer has changed their mind. However, if you receive an incorrect, damaged or defective product, please contact us as soon as possible so we can investigate and arrange an appropriate solution.",
       },
       {
         heading: "3. Damaged or Incorrect Orders",
-        body: "If you received a damaged or wrong item, please contact us immediately at tiarasbeadhub@gmail.com with a photo. We will send a replacement at no extra charge or issue a full refund.",
+        body: "If your order arrives damaged, or you receive something different from what you ordered, please contact us promptly with your order details and, where possible, a photograph of the product. We will review the issue and work towards a fair solution, which may include a replacement or refund where appropriate.",
       },
       {
-        heading: "4. Processing Refunds",
-        body: "Once your refund is approved, it will be processed within 5–7 business days. The credit will be applied to your original payment method.",
+        heading: "4. Changes to Orders",
+        body: "Any changes to your order, including flavours, quantities, delivery dates or collection times, must be requested at least 72 hours in advance and are subject to availability.",
       },
       {
-        heading: "5. Contact Us",
-        body: "For any refund-related questions, please reach out to us at tiarasbeadhub@gmail.com or call +372 5379 0302.",
+        heading: "5. Our Commitment",
+        body: "Your satisfaction matters to us. We are committed to providing freshly baked products, quality service and a pleasant experience with every order. Thank you for choosing Tiara's Bread Hub. We appreciate your support!",
       },
     ],
   },

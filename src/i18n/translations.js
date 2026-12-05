@@ -85,6 +85,7 @@ export const translations = {
     "shop.allBreads": "Shop",
     "shop.errorLoading": "Error loading products:",
     "shop.noProducts": "No products found in this category.",
+    "shop.searchPlaceholder": "Search products...",
     "shop.category.all": "All",
     "shop.category.classic": "Classic",
     "shop.category.fruity": "Fruity",
@@ -137,7 +138,7 @@ export const translations = {
     "checkout.continuePayment": "CONTINUE TO PAYMENT",
     "checkout.paymentRefLabel": "Payment Reference — include this in your transfer",
     "checkout.paymentRefHint":
-      "Enter this exact reference in your bank's payment description or reference field. This is how we match your payment to your order.",
+      "Enter this exact reference in your bank's payment description. This is how we match your payment to your order.",
     "checkout.bankDetails": "Bank Account Details",
     "checkout.bankDetailsHint":
       "Make a transfer from your bank using the details below",
@@ -252,6 +253,7 @@ export const translations = {
     "footer.copyright": "© 2026 Tiara's Bread Hub. Kõik õigused kaitstud.",
     "shop.allBreads": "Kõik leivad",
     "shop.errorLoading": "Toodete laadimise viga:",
+    "shop.searchPlaceholder": "Otsi tooteid...",
     "shop.noProducts": "Selles kategoorias tooteid ei leitud.",
     "shop.category.all": "Kõik",
     "shop.category.classic": "Klassikaline",
@@ -305,7 +307,7 @@ export const translations = {
     "checkout.continuePayment": "JÄTKA MAKSEGA",
     "checkout.paymentRefLabel": "Makse viide — lisage see ülekande juurde",
     "checkout.paymentRefHint":
-      "Sisestage see täpne viide panga makse kirjelduse või viite väljale. Nii seome teie makse tellimusega.",
+      "Sisestage see täpne viide panga makse kirjelduse. Nii seome teie makse tellimusega.",
     "checkout.bankDetails": "Pangakonto andmed",
     "checkout.bankDetailsHint": "Tehke ülekanne oma pangast allpool olevate andmete järgi",
     "checkout.accountName": "Konto omanik",
@@ -430,6 +432,7 @@ export const translations = {
     "footer.contact": "Контакты",
     "footer.copyright": "© 2026 Tiara's Bread Hub. Все права защищены.",
     "shop.allBreads": "Все хлебы",
+    "shop.searchPlaceholder": "Поиск товаров...",
     "shop.errorLoading": "Ошибка загрузки товаров:",
     "shop.noProducts": "В этой категории товаров не найдено.",
     "shop.category.all": "Все",
@@ -484,7 +487,7 @@ export const translations = {
     "checkout.continuePayment": "ПРОДОЛЖИТЬ К ОПЛАТЕ",
     "checkout.paymentRefLabel": "Платёжный референс — укажите при переводе",
     "checkout.paymentRefHint":
-      "Введите этот референс в описание или поле референса платежа в банке. Так мы свяжем оплату с заказом.",
+      "Пожалуйста, введите этот референс в поле описания платежа в банке. Так мы свяжем оплату с заказом.",
     "checkout.bankDetails": "Реквизиты банковского счёта",
     "checkout.bankDetailsHint": "Сделайте перевод из вашего банка по данным ниже",
     "checkout.accountName": "Имя счёта",

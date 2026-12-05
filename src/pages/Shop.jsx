@@ -2,7 +2,7 @@ import React, { useState, useMemo, useEffect } from "react";
 import { useQuery } from "@tanstack/react-query";
 import { useLocation, useNavigate } from "react-router-dom";
 import ProductCard from "../components/store/ProductCard";
-import { Loader2 } from "lucide-react";
+import { Loader2, Search } from "lucide-react";
 import { API_URL } from "../lib/api";
 import { useLanguage } from "../context/LanguageContext";
 
@@ -23,6 +23,7 @@ export default function Shop() {
   const getCategory = () =>
     new URLSearchParams(location.search).get("category") || "all";
   const [activeCategory, setActiveCategory] = useState(getCategory);
+  const [searchQuery, setSearchQuery] = useState("");
 
   useEffect(() => {
     setActiveCategory(getCategory());
@@ -53,12 +54,27 @@ export default function Shop() {
   const products = response?.data || [];
 
   const filtered = useMemo(() => {
-    if (activeCategory === "all") return products;
+    let result = products;
 
-    return products.filter(
-      (p) => p.category?.toLowerCase() === activeCategory.toLowerCase(),
-    );
-  }, [products, activeCategory]);
+    // Filter by category
+    if (activeCategory !== "all") {
+      result = result.filter(
+        (p) => p.category?.toLowerCase() === activeCategory.toLowerCase(),
+      );
+    }
+
+    // Filter by search query
+    if (searchQuery.trim()) {
+      const query = searchQuery.toLowerCase();
+      result = result.filter(
+        (p) =>
+          p.name?.toLowerCase().includes(query) ||
+          p.description?.toLowerCase().includes(query),
+      );
+    }
+
+    return result;
+  }, [products, activeCategory, searchQuery]);
 
   const pageTitle =
     activeCategory === "all"
@@ -83,6 +99,20 @@ export default function Shop() {
         <h1 className="font-heading text-4xl md:text-5xl font-black text-foreground text-center mb-10">
           {pageTitle}
         </h1>
+
+        {/* Search Bar */}
+        <div className="max-w-md mx-auto mb-8">
+          <div className="relative">
+            <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-muted-foreground" />
+            <input
+              type="text"
+              placeholder={t("shop.searchPlaceholder") || "Search products..."}
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              className="w-full pl-10 pr-4 py-3 rounded-full border border-border bg-background text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary font-body"
+            />
+          </div>
+        </div>
 
         {isLoading ? (
           <div className="flex justify-center py-20">

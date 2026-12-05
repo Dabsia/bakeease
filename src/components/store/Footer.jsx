@@ -4,7 +4,7 @@ import { Mail, Phone } from "lucide-react";
 import PolicyModals from "./PolicyModals";
 import { FaFacebook, FaInstagram, FaTiktok } from "react-icons/fa6";
 import { useLanguage } from "../../context/LanguageContext";
-import tiaraLogo from "../../assets/tiara_logo.jpg";
+import tiaraLogo from "../../assets/footer_logo.jpg";
 
 export default function Footer() {
   const [openPolicy, setOpenPolicy] = useState(null);

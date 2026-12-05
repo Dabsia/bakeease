@@ -5,7 +5,7 @@ import { useCart } from "../../context/CartContext";
 import { useLanguage } from "../../context/LanguageContext";
 import { Button } from "../ui/button";
 import LanguageSelector from "./LanguageSelector";
-import tiaraLogo from "../../assets/tiara_logo.jpg";
+import tiaraLogo from "../../assets/footer_logo.jpg";
 
 export default function Navbar() {
   const { itemCount } = useCart();
